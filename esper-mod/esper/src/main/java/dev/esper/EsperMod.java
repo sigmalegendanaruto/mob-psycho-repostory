@@ -16,6 +16,7 @@ import net.minecraft.entity.Entity;
 import net.minecraft.entity.EquipmentSlot;
 import net.minecraft.entity.LivingEntity;
 import net.minecraft.entity.damage.DamageSource;
+import dev.esper.entity.EsperEntities;
 import net.minecraft.entity.effect.StatusEffects;
 import net.minecraft.entity.mob.Monster;
 import net.minecraft.entity.mob.WardenEntity;
@@ -56,6 +57,7 @@ public class EsperMod implements ModInitializer {
     @Override
     public void onInitialize() {
         EsperConfig.load();
+        EsperEntities.init();
         Registry.register(Registries.ITEM, new Identifier(ID, "esper_implant"), EsperItems.IMPLANT);
         ItemGroupEvents.modifyEntriesEvent(ItemGroups.TOOLS).register(e -> e.add(EsperItems.IMPLANT));
 

@@ -54,6 +54,7 @@ public class EsperAbilities {
         }
         w.spawnParticles(ParticleTypes.EXPLOSION, c.x, c.y + 1, c.z, 12, 3, 1.5, 3, 0.15);
         w.spawnParticles(ParticleTypes.END_ROD, c.x, c.y + 1.5, c.z, 80, 4, 2, 4, 0.12);
+        PsyBreak.shatter(p, c.subtract(0, 1, 0), 6.5f, true);
         EsperFx.sound(p, SoundEvents.ENTITY_GENERIC_EXPLODE, 1.5f, 0.55f);
         EsperFx.sound(p, SoundEvents.ENTITY_WARDEN_SONIC_BOOM, 1.1f, 0.7f);
     }
@@ -71,6 +72,7 @@ public class EsperAbilities {
                     EsperFx.push(p, e, 1.6);
                 }
                 EsperFx.ring(w, p.getPos(), r, 0xD0A8FF, (int) (r * 8), 2f);
+                PsyBreak.shatter(p, p.getPos().add(0, -1, 0), 2f + kk * 0.5f, false);
                 w.spawnParticles(ParticleTypes.END_ROD, p.getX(), p.getY() + 1, p.getZ(), 20, r / 2, 0.8, r / 2, 0.08);
                 EsperFx.sound(p, SoundEvents.ENTITY_WARDEN_ATTACK_IMPACT, 1f, 1.1f + kk * 0.08f);
             });
@@ -105,6 +107,8 @@ public class EsperAbilities {
                 }
                 EsperFx.ring(w, p.getPos(), r, 0xB070FF, (int) (r * 10), 2.3f);
                 EsperFx.ring(w, p.getPos().add(0, 1, 0), r * 0.75, 0xE0C0FF, (int) (r * 6), 2f);
+                Vec3d d = p.getRotationVec(1f);
+                PsyBreak.beam(p, p.getPos().add(0, 1, 0), d, r * 1.2, 2.2f, false);
                 w.spawnParticles(ParticleTypes.EXPLOSION, p.getX(), p.getY() + 1, p.getZ(), 4, r / 3, 0.6, r / 3, 0.05);
                 EsperFx.sound(p, SoundEvents.ENTITY_GENERIC_EXPLODE, 1.1f, 0.7f + (float) (r - 7) / 20f);
             });
@@ -134,6 +138,8 @@ public class EsperAbilities {
         }
         w.spawnParticles(ParticleTypes.END_ROD, p.getX(), p.getY() + 1.5, p.getZ(), 120, 6, 3, 6, 0.15);
         w.spawnParticles(ParticleTypes.EXPLOSION, p.getX(), p.getY() + 1, p.getZ(), 10, 4, 2, 4, 0.1);
+        PsyBreak.shatter(p, p.getPos().add(0, -1, 0), 7.5f, true);
+        PsyBreak.levitate(p, p.getPos(), 9, 16);
         EsperFx.sound(p, SoundEvents.ENTITY_ENDER_DRAGON_GROWL, 1.2f, 0.8f);
         EsperFx.sound(p, SoundEvents.ENTITY_GENERIC_EXPLODE, 1.4f, 0.5f);
         EsperFx.sound(p, SoundEvents.ENTITY_WARDEN_SONIC_BOOM, 1f, 0.6f);
