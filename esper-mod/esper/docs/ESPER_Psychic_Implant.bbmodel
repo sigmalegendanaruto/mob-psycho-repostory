@@ -1,0 +1,1459 @@
+{
+  "meta": {
+    "format_version": "4.10",
+    "model_format": "free",
+    "box_uv": true
+  },
+  "name": "ESPER Psychic Implant - Blockbench Geometry",
+  "model_identifier": "esper_psychic_implant",
+  "visible_box": [
+    0,
+    0,
+    0
+  ],
+  "variable_placeholders": "",
+  "resolution": {
+    "width": 16,
+    "height": 16
+  },
+  "elements": [
+    {
+      "uuid": "80ec4c83-0c0a-4266-800f-120e9319342c",
+      "name": "Outer casing",
+      "type": "cube",
+      "from": [
+        -4,
+        -4,
+        -2
+      ],
+      "to": [
+        4,
+        4,
+        2
+      ],
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": null,
+          "cullface": null,
+          "tintindex": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": null,
+          "cullface": null,
+          "tintindex": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": null,
+          "cullface": null,
+          "tintindex": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": null,
+          "cullface": null,
+          "tintindex": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": null,
+          "cullface": null,
+          "tintindex": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": null,
+          "cullface": null,
+          "tintindex": 0,
+          "rotation": 0
+        }
+      },
+      "color": 0
+    },
+    {
+      "uuid": "a1bf7ec4-7ad2-4a97-85ae-44f1f8b4f501",
+      "name": "Front bezel",
+      "type": "cube",
+      "from": [
+        -3,
+        -3,
+        -3
+      ],
+      "to": [
+        3,
+        3,
+        -2
+      ],
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": null,
+          "cullface": null,
+          "tintindex": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": null,
+          "cullface": null,
+          "tintindex": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": null,
+          "cullface": null,
+          "tintindex": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": null,
+          "cullface": null,
+          "tintindex": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": null,
+          "cullface": null,
+          "tintindex": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": null,
+          "cullface": null,
+          "tintindex": 0,
+          "rotation": 0
+        }
+      },
+      "color": 1
+    },
+    {
+      "uuid": "3533943d-a64a-4df8-b5e2-9d333fb2dd25",
+      "name": "Core frame",
+      "type": "cube",
+      "from": [
+        -2,
+        -2,
+        -4
+      ],
+      "to": [
+        2,
+        2,
+        -3
+      ],
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": null,
+          "cullface": null,
+          "tintindex": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": null,
+          "cullface": null,
+          "tintindex": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": null,
+          "cullface": null,
+          "tintindex": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": null,
+          "cullface": null,
+          "tintindex": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": null,
+          "cullface": null,
+          "tintindex": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": null,
+          "cullface": null,
+          "tintindex": 0,
+          "rotation": 0
+        }
+      },
+      "color": 2
+    },
+    {
+      "uuid": "af8eba20-e0a8-4944-91f5-1bf12f94e056",
+      "name": "Psychic crystal",
+      "type": "cube",
+      "from": [
+        -1.5,
+        -1.5,
+        -5
+      ],
+      "to": [
+        1.5,
+        1.5,
+        -3.5
+      ],
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": null,
+          "cullface": null,
+          "tintindex": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": null,
+          "cullface": null,
+          "tintindex": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": null,
+          "cullface": null,
+          "tintindex": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": null,
+          "cullface": null,
+          "tintindex": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": null,
+          "cullface": null,
+          "tintindex": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": null,
+          "cullface": null,
+          "tintindex": 0,
+          "rotation": 0
+        }
+      },
+      "color": 3
+    },
+    {
+      "uuid": "89654a17-46a9-4582-8dae-c55685c216a6",
+      "name": "Left clamp",
+      "type": "cube",
+      "from": [
+        -6,
+        -2,
+        -1
+      ],
+      "to": [
+        -4,
+        2,
+        1
+      ],
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": null,
+          "cullface": null,
+          "tintindex": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": null,
+          "cullface": null,
+          "tintindex": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": null,
+          "cullface": null,
+          "tintindex": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": null,
+          "cullface": null,
+          "tintindex": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": null,
+          "cullface": null,
+          "tintindex": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": null,
+          "cullface": null,
+          "tintindex": 0,
+          "rotation": 0
+        }
+      },
+      "color": 4
+    },
+    {
+      "uuid": "e99d9734-f5a7-459c-ac8c-da2d7dae8475",
+      "name": "Right clamp",
+      "type": "cube",
+      "from": [
+        4,
+        -2,
+        -1
+      ],
+      "to": [
+        6,
+        2,
+        1
+      ],
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": null,
+          "cullface": null,
+          "tintindex": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": null,
+          "cullface": null,
+          "tintindex": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": null,
+          "cullface": null,
+          "tintindex": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": null,
+          "cullface": null,
+          "tintindex": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": null,
+          "cullface": null,
+          "tintindex": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": null,
+          "cullface": null,
+          "tintindex": 0,
+          "rotation": 0
+        }
+      },
+      "color": 4
+    },
+    {
+      "uuid": "ebaca5ba-daef-4a5c-ad78-5575c526f820",
+      "name": "Rear mount",
+      "type": "cube",
+      "from": [
+        -3,
+        -3,
+        2
+      ],
+      "to": [
+        3,
+        3,
+        3
+      ],
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": null,
+          "cullface": null,
+          "tintindex": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": null,
+          "cullface": null,
+          "tintindex": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": null,
+          "cullface": null,
+          "tintindex": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": null,
+          "cullface": null,
+          "tintindex": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": null,
+          "cullface": null,
+          "tintindex": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": null,
+          "cullface": null,
+          "tintindex": 0,
+          "rotation": 0
+        }
+      },
+      "color": 5
+    },
+    {
+      "uuid": "a6df74f7-1ab7-4f23-8310-8583804ed7d5",
+      "name": "Corner stud -3 -3",
+      "type": "cube",
+      "from": [
+        -3.5,
+        -3.5,
+        -3.3
+      ],
+      "to": [
+        -2.5,
+        -2.5,
+        -2.1
+      ],
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": null,
+          "cullface": null,
+          "tintindex": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": null,
+          "cullface": null,
+          "tintindex": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": null,
+          "cullface": null,
+          "tintindex": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": null,
+          "cullface": null,
+          "tintindex": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": null,
+          "cullface": null,
+          "tintindex": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": null,
+          "cullface": null,
+          "tintindex": 0,
+          "rotation": 0
+        }
+      },
+      "color": 6
+    },
+    {
+      "uuid": "2cc98473-c2cb-452b-9458-2e814bd7d676",
+      "name": "Corner stud -3 3",
+      "type": "cube",
+      "from": [
+        -3.5,
+        2.5,
+        -3.3
+      ],
+      "to": [
+        -2.5,
+        3.5,
+        -2.1
+      ],
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": null,
+          "cullface": null,
+          "tintindex": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": null,
+          "cullface": null,
+          "tintindex": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": null,
+          "cullface": null,
+          "tintindex": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": null,
+          "cullface": null,
+          "tintindex": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": null,
+          "cullface": null,
+          "tintindex": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": null,
+          "cullface": null,
+          "tintindex": 0,
+          "rotation": 0
+        }
+      },
+      "color": 6
+    },
+    {
+      "uuid": "7251d5cc-d1bd-499f-9e13-983b81e61f24",
+      "name": "Corner stud 3 -3",
+      "type": "cube",
+      "from": [
+        2.5,
+        -3.5,
+        -3.3
+      ],
+      "to": [
+        3.5,
+        -2.5,
+        -2.1
+      ],
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": null,
+          "cullface": null,
+          "tintindex": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": null,
+          "cullface": null,
+          "tintindex": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": null,
+          "cullface": null,
+          "tintindex": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": null,
+          "cullface": null,
+          "tintindex": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": null,
+          "cullface": null,
+          "tintindex": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": null,
+          "cullface": null,
+          "tintindex": 0,
+          "rotation": 0
+        }
+      },
+      "color": 6
+    },
+    {
+      "uuid": "1264c406-81dd-4aaf-ac6a-2a72dbf6dd0c",
+      "name": "Corner stud 3 3",
+      "type": "cube",
+      "from": [
+        2.5,
+        2.5,
+        -3.3
+      ],
+      "to": [
+        3.5,
+        3.5,
+        -2.1
+      ],
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": null,
+          "cullface": null,
+          "tintindex": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": null,
+          "cullface": null,
+          "tintindex": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": null,
+          "cullface": null,
+          "tintindex": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": null,
+          "cullface": null,
+          "tintindex": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": null,
+          "cullface": null,
+          "tintindex": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": null,
+          "cullface": null,
+          "tintindex": 0,
+          "rotation": 0
+        }
+      },
+      "color": 6
+    },
+    {
+      "uuid": "fba3b969-820e-4792-a314-73b38a2a5644",
+      "name": "Accent rail -2.6",
+      "type": "cube",
+      "from": [
+        -2.95,
+        -1.5,
+        -3.2
+      ],
+      "to": [
+        -2.25,
+        1.5,
+        -2.7
+      ],
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": null,
+          "cullface": null,
+          "tintindex": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": null,
+          "cullface": null,
+          "tintindex": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": null,
+          "cullface": null,
+          "tintindex": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": null,
+          "cullface": null,
+          "tintindex": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": null,
+          "cullface": null,
+          "tintindex": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": null,
+          "cullface": null,
+          "tintindex": 0,
+          "rotation": 0
+        }
+      },
+      "color": 7
+    },
+    {
+      "uuid": "05656f8f-965e-40a5-9408-5057d98fb678",
+      "name": "Accent rail 2.6",
+      "type": "cube",
+      "from": [
+        2.25,
+        -1.5,
+        -3.2
+      ],
+      "to": [
+        2.95,
+        1.5,
+        -2.7
+      ],
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": null,
+          "cullface": null,
+          "tintindex": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": null,
+          "cullface": null,
+          "tintindex": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": null,
+          "cullface": null,
+          "tintindex": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": null,
+          "cullface": null,
+          "tintindex": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": null,
+          "cullface": null,
+          "tintindex": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": null,
+          "cullface": null,
+          "tintindex": 0,
+          "rotation": 0
+        }
+      },
+      "color": 7
+    }
+  ],
+  "outliner": [
+    "80ec4c83-0c0a-4266-800f-120e9319342c",
+    "a1bf7ec4-7ad2-4a97-85ae-44f1f8b4f501",
+    "3533943d-a64a-4df8-b5e2-9d333fb2dd25",
+    "af8eba20-e0a8-4944-91f5-1bf12f94e056",
+    "89654a17-46a9-4582-8dae-c55685c216a6",
+    "e99d9734-f5a7-459c-ac8c-da2d7dae8475",
+    "ebaca5ba-daef-4a5c-ad78-5575c526f820",
+    "a6df74f7-1ab7-4f23-8310-8583804ed7d5",
+    "2cc98473-c2cb-452b-9458-2e814bd7d676",
+    "7251d5cc-d1bd-499f-9e13-983b81e61f24",
+    "1264c406-81dd-4aaf-ac6a-2a72dbf6dd0c",
+    "fba3b969-820e-4792-a314-73b38a2a5644",
+    "05656f8f-965e-40a5-9408-5057d98fb678"
+  ],
+  "textures": [],
+  "animations": [],
+  "display": {
+    "thirdperson_righthand": {
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "gui": {
+      "rotation": [
+        30,
+        225,
+        0
+      ],
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "ground": {
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "translation": [
+        0,
+        2,
+        0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    "fixed": {
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    }
+  }
+}
